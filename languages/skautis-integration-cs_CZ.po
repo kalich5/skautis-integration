@@ -36,11 +36,11 @@ msgstr "Junák - český skaut"
 msgid "https://github.com/skaut"
 msgstr "https://github.com/skaut"
 
-#: class-skautis-integration.php:199 class-skautis-integration.php:283
+#: class-skautis-integration.php:200 class-skautis-integration.php:284
 msgid "The SkautIS integration plugin requires WordPress 7.0 or newer!"
 msgstr "Plugin SkautIS integrace vyžaduje verzi WordPress 7.0 nebo vyšší!"
 
-#: class-skautis-integration.php:204 class-skautis-integration.php:290
+#: class-skautis-integration.php:205 class-skautis-integration.php:291
 msgid "The SkautIS integration plugin requires PHP 8.3 or newer!"
 msgstr "Plugin SkautIS integrace vyžaduje verzi PHP 8.3 nebo vyšší!"
 
@@ -121,7 +121,7 @@ msgid "SkautIS settings"
 msgstr "Nastavení SkautIS"
 
 #: src/admin/class-settings.php:181 src/admin/class-users.php:62
-#: src/admin/class-users.php:107
+#: src/admin/class-users.php:107 src/general/class-privacy.php:136
 msgid "SkautIS"
 msgstr "SkautIS"
 
