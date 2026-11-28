@@ -2,7 +2,7 @@
 /**
  * Contains a stub of the WordPress WP_Site class for phan and PHPStan
  *
- * The skaut/wordpress-stubs package only contains the parts of WordPress that its plugins use. These stubs add the ones this plugin needs on top of it, with the signatures and types from WordPress.
+ * The skaut/wordpress-stubs package only contains the parts of WordPress that its plugins use. These stubs add the ones this plugin needs on top of it, with the signatures and types from WordPress 7.0.
  *
  * @package skautis-integration
  *
