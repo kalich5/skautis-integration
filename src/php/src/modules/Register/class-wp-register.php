@@ -81,10 +81,10 @@ final class WP_Register {
 		if ( is_array( $user_id ) ) {
 			if ( in_array( $user_id['code'], array( 'username_exists', 'email_exists', 'existing_user_login', 'existing_user_email' ), true ) ) {
 				/* translators: The user's e-mail address */
-				wp_die( sprintf( esc_html__( 'Vás email %s je již na webu registrován, ale není propojen se skautIS účtem.', 'skautis-integration' ), esc_html( $user_email ) ), esc_html__( 'Chyba při registraci', 'skautis-integration' ) );
+				wp_die( sprintf( esc_html__( 'Your e-mail %s is already registered on this site, but it is not connected to a skautIS account.', 'skautis-integration' ), esc_html( $user_email ) ), esc_html__( 'Registration error', 'skautis-integration' ) );
 			}
 				/* translators: The error message */
-			wp_die( sprintf( esc_html__( 'Při registraci nastala neočekávaná chyba: %s', 'skautis-integration' ), esc_html( $user_id['message'] ) ), esc_html__( 'Chyba při registraci', 'skautis-integration' ) );
+			wp_die( sprintf( esc_html__( 'An unexpected error occurred during the registration: %s', 'skautis-integration' ), esc_html( $user_id['message'] ) ), esc_html__( 'Registration error', 'skautis-integration' ) );
 		}
 
 		return $user_id;
@@ -105,26 +105,26 @@ final class WP_Register {
 		if ( '' === $sanitized_user_login || ! validate_username( $user_login ) ) {
 			return array(
 				'code'    => 'invalid_username',
-				'message' => __( 'Uživatelské jméno ze skautISu není platné uživatelské jméno ve WordPressu.', 'skautis-integration' ),
+				'message' => __( 'The skautIS username is not a valid WordPress username.', 'skautis-integration' ),
 			);
 		}
 		if ( false !== username_exists( $sanitized_user_login ) ) {
 			return array(
 				'code'    => 'username_exists',
-				'message' => __( 'Uživatelské jméno je již na webu registrováno.', 'skautis-integration' ),
+				'message' => __( 'The username is already registered on this site.', 'skautis-integration' ),
 			);
 		}
 		if ( '' !== $user_email ) {
 			if ( false === is_email( $user_email ) ) {
 				return array(
 					'code'    => 'invalid_email',
-					'message' => __( 'E-mailová adresa ze skautISu není platná.', 'skautis-integration' ),
+					'message' => __( 'The e-mail address from skautIS is not valid.', 'skautis-integration' ),
 				);
 			}
 			if ( false !== email_exists( $user_email ) ) {
 				return array(
 					'code'    => 'email_exists',
-					'message' => __( 'E-mailová adresa je již na webu registrována.', 'skautis-integration' ),
+					'message' => __( 'The e-mail address is already registered on this site.', 'skautis-integration' ),
 				);
 			}
 		}
