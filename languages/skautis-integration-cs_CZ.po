@@ -36,11 +36,11 @@ msgstr "Junák - český skaut"
 msgid "https://github.com/skaut"
 msgstr "https://github.com/skaut"
 
-#: class-skautis-integration.php:191 class-skautis-integration.php:275
+#: class-skautis-integration.php:192 class-skautis-integration.php:276
 msgid "The SkautIS integration plugin requires WordPress 7.0 or newer!"
 msgstr "Plugin SkautIS integrace vyžaduje verzi WordPress 7.0 nebo vyšší!"
 
-#: class-skautis-integration.php:196 class-skautis-integration.php:282
+#: class-skautis-integration.php:197 class-skautis-integration.php:283
 msgid "The SkautIS integration plugin requires PHP 8.3 or newer!"
 msgstr "Plugin SkautIS integrace vyžaduje verzi PHP 8.3 nebo vyšší!"
 
@@ -122,7 +122,8 @@ msgstr "(otevře se v nové záložce)"
 msgid "Settings sections"
 msgstr "Části nastavení"
 
-#: src/admin/class-settings.php:316 src/admin/class-users-management.php:173
+#: src/admin/class-settings.php:316 src/admin/class-skautis-errors.php:76
+#: src/admin/class-users-management.php:173
 #: src/modules/Recruitment/admin/class-appearances-page.php:89
 #: src/modules/Recruitment/admin/class-settings.php:100
 msgid "You do not have sufficient permissions to access this page."
