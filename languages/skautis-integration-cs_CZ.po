@@ -526,7 +526,7 @@ msgstr "Přihlášení přes SkautIS se nepodařilo"
 msgid "Do you have a SkautIS account?"
 msgstr "Máte účet ve SkautISu?"
 
-#: src/frontend/class-login-form.php:90 src/frontendublic/views/login.php:19
+#: src/frontend/class-login-form.php:90 src/frontend/public/views/login.php:19
 #: src/modules/Visibility/frontend/class-frontend.php:106
 msgid "Log in with SkautIS"
 msgstr "Přihlásit se přes SkautIS"
@@ -538,11 +538,11 @@ msgstr ""
 "Přihlašovací jméno a heslo do SkautISu zadáte až na přihlašovací stránce "
 "SkautISu."
 
-#: src/frontendublic/views/login.php:26
+#: src/frontend/public/views/login.php:26
 msgid "You are logged in to SkautIS"
 msgstr "Jste přihlášeni ve SkautISu"
 
-#: src/frontendublic/views/login.php:29
+#: src/frontend/public/views/login.php:29
 msgid "Log out of SkautIS"
 msgstr "Odhlásit se ze SkautISu"
 
