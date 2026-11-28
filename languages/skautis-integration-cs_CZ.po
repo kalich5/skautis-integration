@@ -12,7 +12,7 @@ msgstr ""
 
 #. Plugin Name of the plugin
 #: skautis-integration.php
-#: src/modules/Recruitment/frontend/class-blocks.php:72
+#: src/modules/Recruitment/frontend/class-blocks.php:85
 msgid "SkautIS integration"
 msgstr "SkautIS integration"
 
@@ -36,11 +36,11 @@ msgstr "Junák - český skaut"
 msgid "https://github.com/skaut"
 msgstr "https://github.com/skaut"
 
-#: class-skautis-integration.php:198 class-skautis-integration.php:282
+#: class-skautis-integration.php:199 class-skautis-integration.php:283
 msgid "The SkautIS integration plugin requires WordPress 7.0 or newer!"
 msgstr "Plugin SkautIS integrace vyžaduje verzi WordPress 7.0 nebo vyšší!"
 
-#: class-skautis-integration.php:203 class-skautis-integration.php:289
+#: class-skautis-integration.php:204 class-skautis-integration.php:290
 msgid "The SkautIS integration plugin requires PHP 8.3 or newer!"
 msgstr "Plugin SkautIS integrace vyžaduje verzi PHP 8.3 nebo vyšší!"
 
@@ -563,8 +563,8 @@ msgstr ""
 msgid "Plugin configuration error"
 msgstr "Chyba v konfiguraci pluginu"
 
-#: src/modules/Recruitment/admin/class-appearances-page.php:147
-#: src/modules/Recruitment/frontend/class-blocks.php:327
+#: src/modules/Recruitment/admin/class-appearances-page.php:164
+#: src/modules/Recruitment/frontend/class-blocks.php:370
 msgid "Clubroom"
 msgid_plural "Clubrooms"
 msgstr[0] "Klubovna"
@@ -1202,7 +1202,7 @@ msgstr ""
 "to, že App ID tohoto webu má povolené služby SkautISu pro jednotku."
 
 #: src/modules/Unit/admin/class-settings.php:236
-#: src/modules/Unit/frontend/class-unit-block.php:226
+#: src/modules/Unit/frontend/class-unit-card.php:145
 #: modules/Recruitment/admin/js/skautis-modules-recruitment-blocks.js:137
 msgid "Seat"
 msgstr "Sídlo"
@@ -1211,17 +1211,16 @@ msgstr "Sídlo"
 msgid "Seat on the map"
 msgstr "Sídlo na mapě"
 
-#: src/modules/Unit/admin/class-settings.php:187
+#: src/modules/Unit/admin/class-settings.php:237
 #: src/rules/Rule/class-all.php:143
 msgid "Yes"
 msgstr "Ano"
 
-#: src/modules/Unit/admin/class-settings.php:187
+#: src/modules/Unit/admin/class-settings.php:237
 msgid "No"
 msgstr "Ne"
 
-#: src/modules/Unit/admin/class-settings.php:188
-#: modules/Recruitment/admin/js/skautis-modules-recruitment-blocks.js:75
+#: src/modules/Unit/admin/class-settings.php:238
 msgid "Public contacts"
 msgstr "Veřejné kontakty"
 
@@ -1238,12 +1237,12 @@ msgstr "Bankovní účty"
 msgid "Child units"
 msgstr "Podřízené jednotky"
 
-#: src/modules/Unit/frontend/class-unit-block.php:138
+#: src/modules/Unit/frontend/class-unit-block.php:83
 msgctxt "block"
 msgid "Unit"
 msgstr "Jednotka"
 
-#: src/modules/Unit/frontend/class-unit-block.php:139
+#: src/modules/Unit/frontend/class-unit-block.php:84
 msgid ""
 "The public information about a unit from SkautIS: the seat, the contacts, "
 "the statutory body, the bank account and the child units."
@@ -1251,31 +1250,43 @@ msgstr ""
 "Veřejné informace o jednotce ze SkautISu: sídlo, kontakty, statutární orgán,"
 " bankovní účet a podřízené jednotky."
 
-#: src/modules/Unit/frontend/class-unit-block.php:229
+#: src/modules/Unit/frontend/class-unit-block.php:112
+msgid "Map of the seat. The map is shown on the site."
+msgstr "Mapa sídla. Mapa se zobrazí na webu."
+
+#: src/modules/Unit/frontend/class-unit-block.php:140
+msgid ""
+"The unit could not be loaded from SkautIS. Fill in its registration number "
+"on the \"Unit\" page in the SkautIS menu or in the settings of the block."
+msgstr ""
+"Jednotku se nepodařilo načíst ze SkautISu. Vyplňte její registrační číslo na"
+" stránce „Jednotka“ v menu SkautIS nebo v nastavení bloku."
+
+#: src/modules/Unit/frontend/class-unit-card.php:148
 #: modules/Recruitment/admin/js/skautis-modules-recruitment-blocks.js:46
 #: modules/Recruitment/admin/js/skautis-modules-recruitment-blocks.js:137
 msgid "Registration number"
 msgstr "Registrační číslo"
 
-#: src/modules/Unit/frontend/class-unit-block.php:232
+#: src/modules/Unit/frontend/class-unit-card.php:151
 #: modules/Recruitment/admin/js/skautis-modules-recruitment-blocks.js:137
 msgid "Company ID (IČ)"
 msgstr "IČ"
 
-#: src/modules/Unit/frontend/class-unit-block.php:241
+#: src/modules/Unit/frontend/class-unit-card.php:160
 msgid "Contacts"
 msgstr "Kontakty"
 
-#: src/modules/Unit/frontend/class-unit-block.php:253
+#: src/modules/Unit/frontend/class-unit-card.php:172
 msgid "Statutory body"
 msgstr "Statutární orgán"
 
-#: src/modules/Unit/frontend/class-unit-block.php:256
+#: src/modules/Unit/frontend/class-unit-card.php:175
 #: modules/Recruitment/admin/js/skautis-modules-recruitment-blocks.js:137
 msgid "Contact person"
 msgstr "Kontaktní osoba"
 
-#: src/modules/Unit/frontend/class-unit-block.php:259
+#: src/modules/Unit/frontend/class-unit-card.php:178
 #: modules/Recruitment/admin/js/skautis-modules-recruitment-blocks.js:137
 msgid "Bank account"
 msgid_plural "Bank accounts"
@@ -1283,21 +1294,9 @@ msgstr[0] "Bankovní účet"
 msgstr[1] "Bankovní účty"
 msgstr[2] "Bankovní účty"
 
-#: src/modules/Unit/frontend/class-unit-block.php:265
+#: src/modules/Unit/frontend/class-unit-card.php:184
 msgid "Units"
 msgstr "Jednotky"
-
-#: src/modules/Unit/frontend/class-unit-block.php:303
-msgid "Map of the seat. The map is shown on the site."
-msgstr "Mapa sídla. Mapa se zobrazí na webu."
-
-#: src/modules/Unit/frontend/class-unit-block.php:331
-msgid ""
-"The unit could not be loaded from SkautIS. Fill in its registration number "
-"on the \"Unit\" page in the SkautIS menu or in the settings of the block."
-msgstr ""
-"Jednotku se nepodařilo načíst ze SkautISu. Vyplňte její registrační číslo na"
-" stránce „Jednotka“ v menu SkautIS nebo v nastavení bloku."
 
 #: src/modules/Visibility/admin/class-metabox.php:77
 #: src/rules/admin/class-admin.php:91 src/rules/admin/class-admin.php:154
